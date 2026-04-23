@@ -1,0 +1,16 @@
+{
+  "stepStatuses": [
+    { "leftVehicles": ["ns0"] },
+    { "leftVehicles": ["ns1"] },
+    { "leftVehicles": ["ns2"] },
+    { "leftVehicles": ["ns3"] },
+    { "leftVehicles": ["ns4"] },
+    { "leftVehicles": ["ns5"] },
+    { "leftVehicles": ["ns6"] },
+    { "leftVehicles": ["ns7"] },
+    { "leftVehicles": ["ns8"] },
+    { "leftVehicles": ["ns9"] },
+    { "leftVehicles": ["old"] }
+  ]
+}
+

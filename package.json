@@ -1,0 +1,15 @@
+{
+  "name": "traffic-lights-sim",
+  "private": true,
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^5.9.2"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "sim": "npm run build && node dist/main.js",
+    "test": "npm run build && node --test dist/tests/*.test.js"
+  },
+  "type": "module"
+}

@@ -1,0 +1,79 @@
+{
+  "stepStatuses": [
+    {
+      "leftVehicles": ["s_st_00", "s_r_00", "n_st_00", "n_r_00"]
+    },
+    {
+      "leftVehicles": ["s_st_01", "s_r_01", "n_st_01", "n_r_01"]
+    },
+    {
+      "leftVehicles": ["s_st_02", "s_r_02", "n_st_02"]
+    },
+    {
+      "leftVehicles": ["s_st_03", "n_st_03"]
+    },
+    {
+      "leftVehicles": ["s_st_04", "n_st_04"]
+    },
+    {
+      "leftVehicles": ["s_st_05", "n_st_05"]
+    },
+    {
+      "leftVehicles": ["s_st_06", "n_st_06"]
+    },
+    {
+      "leftVehicles": ["w_st_00", "w_r_00", "e_st_00", "e_r_00"]
+    },
+    {
+      "leftVehicles": ["s_st_07", "n_st_07"]
+    },
+    {
+      "leftVehicles": ["s_l_00", "n_l_00"]
+    },
+    {
+      "leftVehicles": ["s_st_08", "n_st_08", "n_r_02"]
+    },
+    {
+      "leftVehicles": ["w_st_01", "e_st_01"]
+    },
+    {
+      "leftVehicles": ["s_l_01", "n_l_01"]
+    },
+    {
+      "leftVehicles": ["s_st_09", "n_st_09"]
+    },
+    {
+      "leftVehicles": ["w_st_02", "e_st_02"]
+    },
+    {
+      "leftVehicles": ["s_l_02", "n_l_02"]
+    },
+    {
+      "leftVehicles": ["s_st_10", "n_st_10"]
+    },
+    {
+      "leftVehicles": ["w_st_03", "e_st_03"]
+    },
+    {
+      "leftVehicles": ["w_l_00", "e_l_00"]
+    },
+    {
+      "leftVehicles": ["s_st_11", "n_st_11"]
+    },
+    {
+      "leftVehicles": ["s_l_03"]
+    },
+    {
+      "leftVehicles": ["s_st_12"]
+    },
+    {
+      "leftVehicles": ["s_st_13"]
+    },
+    {
+      "leftVehicles": ["w_st_04", "e_st_04"]
+    },
+    {
+      "leftVehicles": ["s_st_14"]
+    }
+  ]
+}

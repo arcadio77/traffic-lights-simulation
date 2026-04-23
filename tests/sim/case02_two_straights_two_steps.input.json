@@ -1,0 +1,9 @@
+{
+  "commands": [
+    { "type": "addVehicle", "vehicleId": "v1", "startRoad": "south", "endRoad": "north" },
+    { "type": "addVehicle", "vehicleId": "v2", "startRoad": "east", "endRoad": "west" },
+    { "type": "step" },
+    { "type": "step" }
+  ]
+}
+

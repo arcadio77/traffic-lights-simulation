@@ -1,0 +1,35 @@
+{
+  "commands": [
+    { "type": "addVehicle", "vehicleId": "old", "startRoad": "east", "endRoad": "west" },
+
+    { "type": "addVehicle", "vehicleId": "ns0", "startRoad": "south", "endRoad": "north" },
+    { "type": "addVehicle", "vehicleId": "ns1", "startRoad": "south", "endRoad": "north" },
+    { "type": "addVehicle", "vehicleId": "ns2", "startRoad": "south", "endRoad": "north" },
+    { "type": "addVehicle", "vehicleId": "ns3", "startRoad": "south", "endRoad": "north" },
+    { "type": "addVehicle", "vehicleId": "ns4", "startRoad": "south", "endRoad": "north" },
+    { "type": "addVehicle", "vehicleId": "ns5", "startRoad": "south", "endRoad": "north" },
+    { "type": "addVehicle", "vehicleId": "ns6", "startRoad": "south", "endRoad": "north" },
+    { "type": "addVehicle", "vehicleId": "ns7", "startRoad": "south", "endRoad": "north" },
+    { "type": "addVehicle", "vehicleId": "ns8", "startRoad": "south", "endRoad": "north" },
+    { "type": "addVehicle", "vehicleId": "ns9", "startRoad": "south", "endRoad": "north" },
+
+    { "type": "step" },
+    { "type": "step" },
+    { "type": "step" },
+    { "type": "step" },
+    { "type": "step" },
+    { "type": "step" },
+    { "type": "step" },
+    { "type": "step" },
+    { "type": "step" },
+    { "type": "step" },
+
+    { "type": "addVehicle", "vehicleId": "new0", "startRoad": "south", "endRoad": "north" },
+    { "type": "addVehicle", "vehicleId": "new1", "startRoad": "south", "endRoad": "north" },
+    { "type": "addVehicle", "vehicleId": "new2", "startRoad": "south", "endRoad": "north" },
+    { "type": "addVehicle", "vehicleId": "new3", "startRoad": "south", "endRoad": "north" },
+
+    { "type": "step" }
+  ]
+}
+
